@@ -24,6 +24,22 @@ ProtoPilot takes any project idea (text) and orchestrates **6 AI agents in paral
 
 ---
 
+## Screenshots
+
+| Home page | Idea input and feature cards |
+|---|---|
+| <img src="screenshots/Screenshot%202026-12-31%20164458.png" alt="ProtoPilot home page" width="500"> | <img src="screenshots/Screenshot%202026-12-31%20164522.png" alt="Idea input and feature cards" width="500"> |
+
+| Feature overview | Projects workspace |
+|---|---|
+| <img src="screenshots/Screenshot%202026-12-31%20164541.png" alt="ProtoPilot feature overview" width="500"> | <img src="screenshots/Screenshot%202026-12-31%20164716.png" alt="Projects workspace" width="500"> |
+
+| GitHub integration settings | Settings and about |
+|---|---|
+| <img src="screenshots/Screenshot%202026-12-31%20164758.png" alt="GitHub integration settings" width="500"> | <img src="screenshots/Screenshot%202026-12-31%20164821.png" alt="Settings and about" width="500"> |
+
+---
+
 ## Architecture
 
 ```
@@ -76,6 +92,7 @@ ProtoPilot takes any project idea (text) and orchestrates **6 AI agents in paral
 /app
 ├── README.md                        ← this file
 ├── design_guidelines.json           ← UI design system (terminal/retro-futurist)
+├── screenshots/                     ← app screenshots
 ├── memory/
 │   ├── PRD.md                       ← product spec + backlog
 │   └── test_credentials.md
